@@ -10,7 +10,7 @@ function ChatWindow({ messages, loading }) {
   }, [messages, loading]);
 
   return (
-    <div className="chat-window">
+    <div className="chat-window" role="log" aria-live="polite" aria-label="Chat messages">
       {messages.map((message) => (
         <MessageBubble key={message.id} message={message} />
       ))}
@@ -18,7 +18,7 @@ function ChatWindow({ messages, loading }) {
         <div className="typing-row">
           <div className="typing-bubble">
             <Spin size="small" />
-            <span>AI is thinking...</span>
+            <span>AI is thinking…</span>
           </div>
         </div>
       )}

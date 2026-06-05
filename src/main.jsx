@@ -9,9 +9,13 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     <ConfigProvider
       theme={{
         token: {
-          colorPrimary: '#2563eb',
-          borderRadius: 8,
-          fontFamily: 'Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+          colorPrimary: '#6366f1',
+          colorBgContainer: '#f0f3fb',
+          colorBorder: '#b8c4de',
+          colorText: '#1a1f36',
+          colorTextSecondary: '#5c6589',
+          borderRadius: 14,
+          fontFamily: 'DM Sans, Inter, ui-sans-serif, system-ui, sans-serif',
         },
       }}
     >

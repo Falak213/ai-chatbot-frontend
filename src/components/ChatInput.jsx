@@ -15,21 +15,30 @@ function ChatInput({ loading, onSend }) {
   };
 
   return (
-    <div className="composer">
-      <TextArea
-        value={value}
-        onChange={(event) => setValue(event.target.value)}
-        onPressEnter={(event) => {
-          if (!event.shiftKey) {
-            event.preventDefault();
-            handleSubmit();
-          }
-        }}
-        placeholder="Message the assistant"
-        autoSize={{ minRows: 1, maxRows: 5 }}
-        disabled={loading}
-      />
-      <Button type="primary" icon={<SendOutlined />} loading={loading} onClick={handleSubmit} aria-label="Send message" />
+    <div className="composer-wrapper">
+      <div className="composer">
+        <TextArea
+          value={value}
+          onChange={(event) => setValue(event.target.value)}
+          onPressEnter={(event) => {
+            if (!event.shiftKey) {
+              event.preventDefault();
+              handleSubmit();
+            }
+          }}
+          placeholder="Message the assistant…"
+          autoSize={{ minRows: 1, maxRows: 5 }}
+          disabled={loading}
+        />
+        <Button
+          type="primary"
+          icon={<SendOutlined />}
+          loading={loading}
+          onClick={handleSubmit}
+          aria-label="Send message"
+        />
+      </div>
+      <p className="composer-hint">Press Enter to send, Shift + Enter for a new line</p>
     </div>
   );
 }

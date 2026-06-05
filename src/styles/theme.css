@@ -1,0 +1,71 @@
+:root {
+  /* Brand — indigo / violet */
+  --color-primary: #6366f1;
+  --color-primary-hover: #4f46e5;
+  --color-primary-subtle: rgba(99, 102, 241, 0.18);
+  --color-primary-glow: rgba(99, 102, 241, 0.35);
+  --color-secondary: #7c86a8;
+  --color-accent: #a78bfa;
+  --color-accent-warm: #f59e0b;
+
+  /* Backgrounds — tinted, not flat white */
+  --color-bg-app: #d8dff0;
+  --color-bg-app-gradient: linear-gradient(145deg, #cdd6ec 0%, #e2e8f8 45%, #d4dcf0 100%);
+  --color-bg-surface: #e8edf8;
+  --color-bg-sidebar: #dde4f4;
+  --color-bg-chat: #e4eaf6;
+  --color-bg-elevated: #f0f3fb;
+  --color-bg-muted: #d0d9ee;
+  --color-bg-assistant: rgba(240, 244, 252, 0.92);
+  --color-bg-glass: rgba(240, 244, 252, 0.75);
+
+  /* Text */
+  --color-text-primary: #1a1f36;
+  --color-text-secondary: #5c6589;
+  --color-text-inverse: #f8faff;
+  --color-text-muted: #8b93b3;
+
+  /* Borders & states */
+  --color-border: #b8c4de;
+  --color-border-strong: #9aaacf;
+  --color-hover: rgba(99, 102, 241, 0.1);
+  --color-active: rgba(99, 102, 241, 0.2);
+  --color-error-bg: #fde8ea;
+  --color-error-border: #f5b5bd;
+  --color-error-text: #b42334;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(26, 31, 54, 0.06);
+  --shadow-md: 0 8px 24px rgba(26, 31, 54, 0.1);
+  --shadow-composer: 0 0 0 1px var(--color-border), 0 8px 28px rgba(26, 31, 54, 0.12);
+  --shadow-glow: 0 0 20px var(--color-primary-glow);
+
+  /* Layout */
+  --sidebar-width: 300px;
+  --header-height: 60px;
+  --chat-max-width: 780px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* Typography */
+  --font-family: 'DM Sans', Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-size-sm: 0.75rem;
+  --font-size-base: 0.9375rem;
+  --font-size-lg: 1.125rem;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 220ms ease;
+}
